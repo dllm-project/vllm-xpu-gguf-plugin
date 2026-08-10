@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "description": "Model registry for vllm-xpu-gguf-plugin",
+  "last_updated": null,
+  "total_models": 0,
+  "models": []
+}
