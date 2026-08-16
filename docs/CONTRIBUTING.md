@@ -2,6 +2,8 @@
 
 This document provides guidelines for contributing to the vLLM XPU GGUF Plugin project.
 
+**See [ROADMAP.md](../ROADMAP.md) for how contributions fit into the 8-phase development lifecycle.**
+
 ## Development Workflow
 
 ### 1. Fork & Clone

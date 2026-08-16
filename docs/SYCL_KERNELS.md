@@ -2,6 +2,8 @@
 
 This document details the SYCL kernel architecture for dequantization and quantized matrix multiplication on Intel Arc Pro B60/B70.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 1 (SYCL Kernel Development) covering all 24 kernels and timeline.**
+
 ## Kernel Architecture Overview
 
 ```

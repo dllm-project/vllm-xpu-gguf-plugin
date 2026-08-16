@@ -2,6 +2,8 @@
 
 This document covers production deployment strategies, monitoring, and operational considerations for the vLLM XPU GGUF Plugin.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 6 (Production Deployment) and the complete production timeline.**
+
 ## Deployment Architectures
 
 ### Single-Node Deployment

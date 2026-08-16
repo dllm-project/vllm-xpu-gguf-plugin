@@ -2,6 +2,8 @@
 
 This document describes the C++ layer that registers SYCL dequantization kernels as PyTorch native operations on the XPU device.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 2 (PyTorch Extension Binding) covering the complete C++ architecture.**
+
 ## Directory Structure
 
 ```

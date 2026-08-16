@@ -4,6 +4,8 @@
 
 This document describes the high-level architecture of the `vllm-xpu-gguf-plugin`, a vLLM plugin that enables execution of **all GGUF quantization formats** on **Intel Arc Pro B60/B70** GPUs via SYCL/DPC++ kernels, achieving unprecedented inference speed through XMX matrix engine utilization.
 
+**See [ROADMAP.md](../ROADMAP.md) for implementation phases and timeline. This complete architecture will be implemented by Phase 6.**
+
 ## System Layers
 
 ```

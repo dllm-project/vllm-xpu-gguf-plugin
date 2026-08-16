@@ -290,16 +290,33 @@ logging:
 
 ---
 
-## 📚 Documentation
+## 📚 Documentation & Roadmap
 
-- **[Setup & Build Guide](docs/SETUP.md)** - Complete installation instructions
-- **[Architecture Overview](docs/ARCHITECTURE.md)** - System design and component details
-- **[Model Compatibility](docs/COMPATIBILITY.md)** - Full Hugging Face catalog coverage
-- **[Quantization Formats](docs/QUANTIZATION_FORMATS.md)** - Supported GGUF formats
-- **[Performance Guide](docs/PERFORMANCE.md)** - Optimization strategies
-- **[SYCL Kernels](docs/SYCL_KERNELS.md)** - Kernel implementation details
-- **[Deployment Guide](docs/DEPLOYMENT.md)** - Production deployment strategies
-- **[Python Integration](docs/PYTHON_INTEGRATION.md)** - API reference and examples
+### 🗺️ [**Production Roadmap**](ROADMAP.md) — **START HERE**
+
+Complete 8-phase roadmap from foundation to production deployment:
+- **Phase 0**: Foundation & Setup (🔄 In Progress)
+- **Phase 1**: SYCL Kernel Development
+- **Phase 2**: PyTorch Extension Binding
+- **Phase 3**: Plugin Integration & Model Loading
+- **Phase 4**: Comprehensive Testing
+- **Phase 5**: Performance Optimization
+- **Phase 6**: Production Deployment
+- **Phase 7**: Maintenance & Roadmap
+
+### 📖 Technical Documentation
+
+- **[Setup & Build Guide](docs/SETUP.md)** - Installation by phase
+- **[Architecture Overview](docs/ARCHITECTURE.md)** - System design and components
+- **[Model Compatibility](docs/COMPATIBILITY.md)** - 50+ supported models
+- **[Quantization Formats](docs/QUANTIZATION_FORMATS.md)** - GGUF format reference
+- **[SYCL Kernels](docs/SYCL_KERNELS.md)** - Kernel architecture & optimization
+- **[CPP Dispatcher](docs/CPP_DISPATCHER.md)** - PyTorch extension binding
+- **[Python Integration](docs/PYTHON_INTEGRATION.md)** - Weight loading & parsing
+- **[Performance Guide](docs/PERFORMANCE.md)** - Optimization & benchmarking
+- **[Deployment Guide](docs/DEPLOYMENT.md)** - Production strategies
+- **[Testing Guide](docs/TESTING.md)** - Test strategy & CI/CD
+- **[Contributing Guide](docs/CONTRIBUTING.md)** - Development workflow
 
 ---
 

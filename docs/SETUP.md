@@ -2,6 +2,8 @@
 
 This document covers environment setup, build configuration, and installation for the vLLM XPU GGUF Plugin.
 
+**See [ROADMAP.md](../ROADMAP.md) for the complete 8-phase production roadmap. This guide covers Phase 0 (Foundation & Setup) through Phase 6 (Production Deployment).**
+
 ## Prerequisites
 
 ### Hardware Requirements

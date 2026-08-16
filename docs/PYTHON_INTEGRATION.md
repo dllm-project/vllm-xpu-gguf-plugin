@@ -2,6 +2,8 @@
 
 This document describes the Python layer that bridges GGUF model files with vLLM's internal architecture, handling weight parsing, tensor mapping, and plugin registration.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 3 (Plugin Integration & Model Loading) and the complete development lifecycle.**
+
 ## Directory Structure
 
 ```

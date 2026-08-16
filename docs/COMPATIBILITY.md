@@ -2,6 +2,8 @@
 
 This document defines the strategy for achieving **complete compatibility** with all open-source models available on Hugging Face, covering architecture families, quantization variants, and edge cases.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 3 (Plugin Integration & Model Loading) which achieves 50+ model compatibility.**
+
 ## Architecture Family Coverage
 
 ### Fully Supported (100% GGUF Quantization Coverage)

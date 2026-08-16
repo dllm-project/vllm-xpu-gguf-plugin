@@ -2,6 +2,8 @@
 
 This document details performance optimization strategies, benchmarking methodologies, and tuning parameters for the vLLM XPU GGUF Plugin.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 5 (Performance Optimization) and the complete development roadmap.**
+
 ## XMX Matrix Engine Optimization
 
 ### XMX Utilization Strategy

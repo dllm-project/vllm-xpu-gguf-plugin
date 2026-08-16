@@ -2,6 +2,8 @@
 
 This document defines the comprehensive testing strategy for the vLLM XPU GGUF Plugin, ensuring numerical accuracy, performance, and compatibility across all supported formats and models.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 4 (Comprehensive Testing) and how it fits into the complete development timeline.**
+
 ## Test Categories
 
 ### 1. Unit Tests

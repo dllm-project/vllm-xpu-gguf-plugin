@@ -2,6 +2,8 @@
 
 This document catalogs all GGUF quantization formats supported by the plugin, with implementation status and XMX optimization notes for Intel Arc Pro B60/B70.
 
+**See [ROADMAP.md](../ROADMAP.md) for Phase 1 (SYCL Kernel Development) which implements all formats listed below.**
+
 ## Supported Formats
 
 ### Block Floating Point (BF) Formats
